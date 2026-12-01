@@ -2,6 +2,103 @@
  "_uitleg": "Pas dit bestand aan om de updates op de website te veranderen. Zet een nieuwe update bovenaan in 'eerder'. Optioneel: 'volgende' (versie, titel, punten) voor een 'Binnenkort'-kaart. 'afbeelding' = plaatje uit de map media.",
  "eerder": [
   {
+   "versie": "1.6.0",
+   "datum": "2026-12-01",
+   "titel": {
+    "nl": "De grote stadsupdate",
+    "en": "The big city update",
+    "de": "Das große Stadt-Update"
+   },
+   "punten": [
+    {
+     "nl": "Containerhaven aan de Maas: een groot containerschip en kranen die echt containers lossen op trekkers",
+     "en": "Container harbour on the Maas: a big container ship and cranes that really unload containers onto trucks",
+     "de": "Containerhafen an der Maas: ein großes Containerschiff und Kräne, die wirklich Container auf Zugmaschinen laden"
+    },
+    {
+     "nl": "Kermis met reuzenrad, draaimolen, zweefmolen, botsauto's, kraampjes en muziek. Je kunt zelf in de attracties!",
+     "en": "A fair with a Ferris wheel, carousel, swing ride, bumper cars, stalls and music. You can ride the attractions yourself!",
+     "de": "Eine Kirmes mit Riesenrad, Karussell, Kettenkarussell, Autoscooter, Buden und Musik. Du kannst selbst mitfahren!"
+    },
+    {
+     "nl": "Metro onder de grond: 7 haltes door de stad, ondergrondse stations, schuifdeuren en echte ritten door de tunnel",
+     "en": "Underground metro: 7 stops across the city, underground stations, sliding doors and real rides through the tunnel",
+     "de": "U-Bahn: 7 Haltestellen in der ganzen Stadt, unterirdische Bahnhöfe, Schiebetüren und echte Fahrten durch den Tunnel"
+    },
+    {
+     "nl": "4 nieuwe missies: Containerklus, Achtervolging, Metrokoerier en Verloren kind",
+     "en": "4 new missions: Container job, Pursuit, Metro courier and Lost child",
+     "de": "4 neue Missionen: Container-Auftrag, Verfolgung, Metro-Kurier und Verlorenes Kind"
+    },
+    {
+     "nl": "FPS-teller rechtsboven, zodat je live ziet hoe soepel de game loopt (F3 = aan/uit)",
+     "en": "FPS counter in the top right, so you can see live how smoothly the game runs (F3 = on/off)",
+     "de": "FPS-Anzeige oben rechts, damit du live siehst, wie flüssig das Spiel läuft (F3 = an/aus)"
+    },
+    {
+     "nl": "Ga elk gebouw binnen: kantoren, hotel, bank, restaurants, sportschool, loodsen en woningen, allemaal volledig ingericht",
+     "en": "Walk into every building: offices, hotel, bank, restaurants, gym, warehouses and homes, all fully furnished",
+     "de": "Betritt jedes Gebäude: Büros, Hotel, Bank, Restaurants, Fitnessstudio, Lagerhallen und Wohnungen, alle voll eingerichtet"
+    },
+    {
+     "nl": "Veel mooiere graphics: echte schaduw in hoeken, nevel in de verte, wolkenschaduwen en spiegelende ramen",
+     "en": "Much better graphics: real shadows in corners, distant haze, cloud shadows and reflective windows",
+     "de": "Viel schönere Grafik: echte Schatten in Ecken, Dunst in der Ferne, Wolkenschatten und spiegelnde Fenster"
+    },
+    {
+     "nl": "Nieuw weer: golvend water, schuine regen met plassen en spatten, sneeuwvlokken, wind en meeuwen",
+     "en": "New weather: wavy water, slanted rain with puddles and splashes, snowflakes, wind and seagulls",
+     "de": "Neues Wetter: Wellen, schräger Regen mit Pfützen und Spritzern, Schneeflocken, Wind und Möwen"
+    },
+    {
+     "nl": "Alle auto's, bussen, vrachtwagens, scooters, motoren, fietsen en tractoren opnieuw gemaakt, met glazen ruiten en een interieur",
+     "en": "All cars, buses, trucks, scooters, motorbikes, bikes and tractors remade, with glass windows and interiors",
+     "de": "Alle Autos, Busse, Lkw, Roller, Motorräder, Fahrräder und Traktoren neu gebaut, mit Glasscheiben und Innenraum"
+    },
+    {
+     "nl": "First person in de auto alsof je er echt in zit, met stuur, dashboard en snelheidsmeter",
+     "en": "First person in the car like you're really inside, with steering wheel, dashboard and speedometer",
+     "de": "Ego-Perspektive im Auto wie echt, mit Lenkrad, Armaturenbrett und Tacho"
+    },
+    {
+     "nl": "Echte schade: deuken, gebarsten ruiten en rondvliegende brokstukken",
+     "en": "Real damage: dents, cracked windows and flying debris",
+     "de": "Echter Schaden: Dellen, gesprungene Scheiben und herumfliegende Trümmer"
+    },
+    {
+     "nl": "Tram door de stad met haltes waar je in- en uitstapt, en boten op de Maas",
+     "en": "A tram through the city with stops where you get on and off, and boats on the Maas",
+     "de": "Eine Straßenbahn durch die Stadt mit Haltestellen zum Ein- und Aussteigen, und Boote auf der Maas"
+    },
+    {
+     "nl": "Slimmere politie: wegblokkades, een helikopter met zoeklicht en ze snijden je af. Verstop je om ze kwijt te raken",
+     "en": "Smarter police: roadblocks, a helicopter with searchlight and they cut you off. Hide to lose them",
+     "de": "Klügere Polizei: Straßensperren, ein Hubschrauber mit Suchscheinwerfer und sie schneiden dir den Weg ab. Versteck dich, um sie abzuhängen"
+    },
+    {
+     "nl": "Levende straten: mensen bellen, kletsen, laten de hond uit en lopen met een paraplu als het regent",
+     "en": "Living streets: people make calls, chat, walk their dogs and carry umbrellas when it rains",
+     "de": "Lebendige Straßen: Leute telefonieren, plaudern, führen Hunde aus und tragen Schirme, wenn es regnet"
+    },
+    {
+     "nl": "'s Nachts lichtplassen onder de lantaarns en koplampen die echt de weg verlichten",
+     "en": "At night, light pools under street lamps and headlights that really light up the road",
+     "de": "Nachts Lichtkegel unter den Laternen und Scheinwerfer, die die Straße wirklich ausleuchten"
+    },
+    {
+     "nl": "2 nieuwe personages met 4 zijmissies: Tante Truus en Dennis Drift",
+     "en": "2 new characters with 4 side missions: Aunt Truus and Dennis Drift",
+     "de": "2 neue Figuren mit 4 Nebenmissionen: Tante Truus und Dennis Drift"
+    },
+    {
+     "nl": "Nieuw laadscherm, beter geluid en betere prestaties",
+     "en": "New loading screen, better sound and better performance",
+     "de": "Neuer Ladebildschirm, besserer Sound und bessere Leistung"
+    }
+   ],
+   "afbeelding": "media/kermis.jpg"
+  },
+  {
    "versie": "1.5.9",
    "datum": "2026-11-27",
    "titel": {

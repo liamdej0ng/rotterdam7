@@ -392,7 +392,7 @@ document.getElementById('cx').onclick=closeChar;cm.onclick=e=>{if(e.target===cm)
 addEventListener('keydown',e=>{if(!cm.classList.contains('on'))return;if(e.key==='Escape')closeChar();if(e.key==='ArrowRight')openChar((cur+1)%R7_CHARS.length);if(e.key==='ArrowLeft')openChar((cur+R7_CHARS.length-1)%R7_CHARS.length);});
 document.querySelectorAll('.langs button').forEach(b=>b.onclick=()=>{L=b.dataset.l;try{localStorage.setItem('r7lang',L)}catch(e){}show();});
 show();
-fetch('update.json',{cache:'no-store'}).then(r=>r.json()).then(u=>{if(u.app){ver=u.app;const url=u.appUrl||('https://github.com/liamdej0ng/rotterdam7/releases/download/v'+u.app+'/Rotterdam-VII-Setup-'+u.app+'.exe');document.getElementById('dlbtn').href=url;}show();}).catch(()=>{});
+fetch('update.json',{cache:'no-store'}).then(r=>r.json()).then(u=>{if(u.app){ver=u.version||u.app;const url=u.appUrl||('https://github.com/liamdej0ng/rotterdam7/releases/download/v'+u.app+'/Rotterdam-VII-Setup-'+u.app+'.exe');document.getElementById('dlbtn').href=url;}show();}).catch(()=>{});
 const nav=document.getElementById('nav');addEventListener('scroll',()=>nav.classList.toggle('solid',scrollY>60),{passive:true});
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{threshold:.15});
 document.querySelectorAll('.rv').forEach(e=>io.observe(e));

@@ -1,14 +1,14 @@
 {
- "version": "1.5.9",
+ "version": "1.6.0",
  "game": "https://liamdej0ng.github.io/rotterdam7/game.html",
- "sha256": "aa8069a85bcbb30cbd023150ce54a800f68c8a19f913143d83096b3095c520b9",
- "notes": "Opgelost: je kunt niet meer onder een brug terechtkomen, en de camera gaat niet meer door muren, gebouwen, bomen of de grond heen.",
+ "sha256": "d53fd3fff33969c201999914b3efc633c8a77934fdd42882a6d6424f7d9fba3a",
+ "notes": "De grote stadsupdate: containerhaven met kranen, kermis met reuzenrad, metro onder de grond met 7 haltes, tram, boten, 4 nieuwe missies, elk gebouw in, veel mooiere graphics en auto's, slimmere politie en een FPS-teller (F3).",
  "launcher": "1.0.3",
  "launcherUrl": "https://liamdej0ng.github.io/rotterdam7/",
  "app": "1.0.6",
  "appUrl": "https://github.com/liamdej0ng/rotterdam7/releases/download/v1.0.6/Rotterdam-VII-Setup-1.0.6.exe",
  "i18n": "https://liamdej0ng.github.io/rotterdam7/dict.json",
- "i18nVersion": "1.3.1",
- "i18nSha256": "49a691d610c56b2704bd4a132cc1df617ea2c9a4678f92b37d452c29d7aceefe",
+ "i18nVersion": "1.3.2",
+ "i18nSha256": "41deba35a9bfeca0ffb21f8de1219f4288dd0ed8acd8399e8d9f02eeda9d9e84",
  "discordAppId": "1575432127783243929"
 }
