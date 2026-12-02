@@ -2,6 +2,72 @@
  "_uitleg": "Pas dit bestand aan om de updates op de website te veranderen. Zet een nieuwe update bovenaan in 'eerder'. Optioneel: 'volgende' (versie, titel, punten) voor een 'Binnenkort'-kaart. 'afbeelding' = plaatje uit de map media.",
  "eerder": [
   {
+   "versie": "1.6.1",
+   "datum": "2026-12-02",
+   "titel": {
+    "nl": "Missies en gameplay",
+    "en": "Missions and gameplay",
+    "de": "Missionen und Gameplay"
+   },
+   "punten": [
+    {
+     "nl": "De Grote Bankkraak: kraak de kluis met een draaislot, pak de buit en ontsnap. Missies hebben nu checkpoints en je kunt opnieuw proberen met R",
+     "en": "The Big Bank Job: crack the vault's dial lock, grab the loot and escape. Missions now have checkpoints and you can retry with R",
+     "de": "Der große Bankraub: Knack das Zahlenschloss des Tresors, schnapp dir die Beute und entkomm. Missionen haben jetzt Checkpoints und du kannst mit R neu starten"
+    },
+    {
+     "nl": "Auto's stelen zoals in GTA: deur open, bestuurder eruit. Elke bestuurder reageert anders, en je zit nu echt ín de auto",
+     "en": "Steal cars GTA-style: open the door, pull the driver out. Every driver reacts differently, and you now really sit inside the car",
+     "de": "Autos klauen wie in GTA: Tür auf, Fahrer raus. Jeder Fahrer reagiert anders, und du sitzt jetzt wirklich im Auto"
+    },
+    {
+     "nl": "Werkende binnen- en buitenspiegels, en je ziet mensen in andere auto's zitten",
+     "en": "Working rear-view and side mirrors, and you can see people sitting in other cars",
+     "de": "Funktionierende Innen- und Außenspiegel, und du siehst Leute in anderen Autos sitzen"
+    },
+    {
+     "nl": "Ragdoll bij aanrijdingen: hoe harder je rijdt, hoe verder ze vliegen",
+     "en": "Ragdoll on collisions: the faster you drive, the further they fly",
+     "de": "Ragdoll bei Zusammenstößen: Je schneller du fährst, desto weiter fliegen sie"
+    },
+    {
+     "nl": "7 nieuwe kermisspellen met prijzen, waaronder ringwerpen, schiettent, grijpautomaat en de Kop van Jut",
+     "en": "7 new fair games with prizes, including ring toss, shooting gallery, claw machine and the high striker",
+     "de": "7 neue Kirmesspiele mit Preisen, darunter Ringwerfen, Schießbude, Greifautomat und Hau den Lukas"
+    },
+    {
+     "nl": "Zwemmen, boot huren en zelf varen over de Maas",
+     "en": "Swim, rent a boat and sail the Maas yourself",
+     "de": "Schwimmen, ein Boot mieten und selbst über die Maas fahren"
+    },
+    {
+     "nl": "Willekeurige gebeurtenissen: overvallen, ongelukken, autobranden en zakkenrollers. Bel 112 voor hulpdiensten",
+     "en": "Random events: robberies, accidents, car fires and pickpockets. Call 112 for emergency services",
+     "de": "Zufällige Ereignisse: Überfälle, Unfälle, Autobrände und Taschendiebe. Ruf 112 für Rettungsdienste"
+    },
+    {
+     "nl": "Kledingwinkel, honger en slaap, fotomodus, dag-evenementen (markt, voetbal, Koningsdag) en je zaken uitbreiden",
+     "en": "Clothing shop, hunger and sleep, photo mode, daily events (market, football, King's Day) and expanding your businesses",
+     "de": "Kleidungsladen, Hunger und Schlaf, Fotomodus, Tagesereignisse (Markt, Fußball, Königstag) und deine Geschäfte ausbauen"
+    },
+    {
+     "nl": "Telefoon met nieuwe apps: berichten, statistieken, gespeelde missies opnieuw spelen en prijzen",
+     "en": "Phone with new apps: messages, stats, replay completed missions and prizes",
+     "de": "Handy mit neuen Apps: Nachrichten, Statistiken, gespielte Missionen wiederholen und Preise"
+    },
+    {
+     "nl": "Metro: niet meer schokken, rondlopen in de wagon, passagiers en deuren die open en dicht gaan. Binnen zie je jezelf en de kaart toont waar je bent",
+     "en": "Metro: no more shaking, walk around the carriage, passengers and doors that open and close. Indoors you see yourself and the map shows where you are",
+     "de": "Metro: kein Ruckeln mehr, im Wagen herumlaufen, Fahrgäste und Türen, die auf- und zugehen. Drinnen siehst du dich selbst und die Karte zeigt, wo du bist"
+    },
+    {
+     "nl": "Rustigere bomen en bediening voor telefoons en tablets",
+     "en": "Calmer trees and touch controls for phones and tablets",
+     "de": "Ruhigere Bäume und Touch-Steuerung für Handys und Tablets"
+    }
+   ]
+  },
+  {
    "versie": "1.6.0",
    "datum": "2026-12-01",
    "titel": {

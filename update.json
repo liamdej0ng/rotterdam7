@@ -1,8 +1,8 @@
 {
- "version": "1.6.0",
+ "version": "1.6.1",
  "game": "https://liamdej0ng.github.io/rotterdam7/game.html",
- "sha256": "d53fd3fff33969c201999914b3efc633c8a77934fdd42882a6d6424f7d9fba3a",
- "notes": "De grote stadsupdate: containerhaven met kranen, kermis met reuzenrad, metro onder de grond met 7 haltes, tram, boten, 4 nieuwe missies, elk gebouw in, veel mooiere graphics en auto's, slimmere politie en een FPS-teller (F3).",
+ "sha256": "c7160480c93dc1d9ce75b84860b8d8e31050d66338164d4983ec816392509368",
+ "notes": "Missies en gameplay: de grote bankkraak met kluis kraken, auto's stelen zoals in GTA, ragdoll bij aanrijdingen, 7 kermisspellen, zwemmen en varen, kledingwinkel, honger en slaap, 112 en hulpdiensten, fotomodus, dag-evenementen, statistieken, werkende spiegels en een betere metro.",
  "launcher": "1.0.3",
  "launcherUrl": "https://liamdej0ng.github.io/rotterdam7/",
  "app": "1.0.6",
