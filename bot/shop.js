@@ -97,7 +97,7 @@ export async function shop(req, env) {
   const url = new URL(req.url), p = url.pathname, origin = url.origin;
   if (req.method === 'OPTIONS') return new Response(null, { headers: CORS });
 
-  if (p === '/shop/catalog') return json({ items: CATALOG, ready: !!ready(env) });
+  if (p === '/shop/catalog') return json({ items: CATALOG, ready: !!ready(env), ontbreekt: ['PADDLE_API_KEY', 'PADDLE_WEBHOOK_SECRET', 'PADDLE_CLIENT_TOKEN'].filter(k => !env[k]) });
   if (!ready(env)) return p.startsWith('/shop/') ? json({ error: 'De winkel is nog niet ingesteld.' }, 503) : page('Nog niet klaar', 'De winkel van Rotterdam VII is nog niet ingesteld.');
 
   // 1) Speler-ID. Geen account nodig: de herstelcode IS de sleutel (80 bits willekeur), het ID is er een hash van.
