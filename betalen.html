@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Betalen – Rotterdam VII</title>
+<link rel="icon" href="favicon.png">
+<style>
+@font-face{font-family:Anton;src:url(fonts/anton-400.woff2) format('woff2')}
+@font-face{font-family:Inter;src:url(fonts/inter-400.woff2) format('woff2')}
+:root{--ink:#0b0716;--gold:#ffd23a;--txt:#f4eefc}
+body{margin:0;min-height:100vh;display:grid;place-items:center;background:radial-gradient(circle at 50% 0,#3b1a6e,var(--ink) 70%);color:var(--txt);font:17px/1.6 Inter,system-ui,sans-serif;text-align:center}
+main{max-width:520px;padding:32px}
+h1{font:400 44px Anton,Impact,sans-serif;color:var(--gold);letter-spacing:.03em;margin:0 0 8px}
+small,a{color:#bdb3d6}
+</style>
+</head>
+<body>
+<main>
+  <h1 id="t">ROTTERDAM VII</h1>
+  <p id="m">Betaalscherm laden…</p>
+  <p><small>De betaling wordt verwerkt door Paddle.com, onze officiële wederverkoper. <a href="voorwaarden.html">Voorwaarden</a></small></p>
+</main>
+<script src="https://cdn.paddle.com/paddle/v2/paddle.js"></script>
+<script>
+(async () => {
+  const $ = i => document.getElementById(i), say = (t, m) => { $('t').textContent = t; $('m').textContent = m; };
+  const txn = new URLSearchParams(location.search).get('_ptxn');
+  if (!txn) return say('ROTTERDAM VII', 'Koop items in het spel: open je telefoon (P) en kies de Winkel-app.');
+  try {
+    const u = await (await fetch('update.json', { cache: 'no-store' })).json();
+    const c = await (await fetch(u.shop.replace(/\/$/, '') + '/shop/config', { cache: 'no-store' })).json();
+    if (!c.token) throw new Error('geen token');
+    if (c.env === 'sandbox') Paddle.Environment.set('sandbox');
+    Paddle.Initialize({
+      token: c.token,
+      checkout: { settings: { displayMode: 'overlay', locale: 'nl', theme: 'dark', allowLogout: false } },
+      eventCallback: e => {
+        if (e.name === 'checkout.completed') say('BEDANKT! 🎉', 'Je betaling is gelukt. Ga terug naar Rotterdam VII: je aankoop staat binnen een paar seconden in de Winkel-app.');
+        if (e.name === 'checkout.closed') say('ROTTERDAM VII', 'Betaling gestopt. Je kunt dit venster sluiten.');
+      },
+    });
+    say('ROTTERDAM VII', 'Rond je betaling af in het venster.');
+  } catch (e) { say('OEPS', 'Het betaalscherm kon niet laden. Probeer het later opnieuw vanuit het spel.'); }
+})();
+</script>
+</body>
+</html>

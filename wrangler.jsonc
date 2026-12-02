@@ -1,4 +1,4 @@
-// Cloudflare Worker (bouwt automatisch bij elke push): alleen de Rotterdam VII Discord-bot (de website staat op GitHub Pages).
+// Cloudflare Worker (bouwt automatisch bij elke push): de Rotterdam VII Discord-bot + de winkel (/shop, /auth). De website staat op GitHub Pages.
 {
   "name": "rotterdam7",
   "main": "bot/worker.js",
@@ -7,5 +7,8 @@
   "vars": {
     // Openbare sleutel van de Discord-app "Rotterdam VII" (geen geheim).
     "PUBLIC_KEY": "9e8787391f15b24b9d30a7e66bddaa78a70114dd8742ec6f997a4d58fc45b153"
-  }
+  },
+  // Winkel: aankopen per speler in een Durable Object (wordt bij het uploaden vanzelf aangemaakt).
+  "durable_objects": { "bindings": [{ "name": "SHOP", "class_name": "ShopStore" }] },
+  "migrations": [{ "tag": "winkel-v1", "new_sqlite_classes": ["ShopStore"] }]
 }

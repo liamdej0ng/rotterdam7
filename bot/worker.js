@@ -2,6 +2,9 @@
 // Draait gratis op Cloudflare Workers. Discord stuurt elk slash-commando naar deze URL.
 // Nodig: omgevingsvariabele PUBLIC_KEY (de "Public Key" van de Discord-app Rotterdam VII).
 
+import { shop } from './shop.js';
+export { ShopStore } from './shop.js';
+
 const REPO = 'liamdej0ng/rotterdam7';
 const SITE = 'https://rotterdamvii.nl/';
 const UPDATE_JSON = 'https://liamdej0ng.github.io/rotterdam7/update.json';
@@ -76,6 +79,11 @@ function tip() {
 
 export default {
   async fetch(req, env) {
+    const pad = new URL(req.url).pathname;
+    if (pad.startsWith("/shop/")) {
+      try { const r = await shop(req, env); if (r) return r; } catch (e) { return new Response('Winkelfout', { status: 500 }); }
+      return new Response('Niet gevonden', { status: 404 });
+    }
     if (req.method !== 'POST') return new Response('Rotterdam VII-bot draait ✅');
     const body = await req.text();
     if (!(await echtVanDiscord(req, body, env.PUBLIC_KEY))) return new Response('Ongeldige handtekening', { status: 401 });
