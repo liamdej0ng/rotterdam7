@@ -4,6 +4,8 @@
   "main": "bot/worker.js",
   "compatibility_date": "2026-11-01",
   "workers_dev": true,
+  // Instellingen die in het Cloudflare-dashboard zijn gezet blijven bewaard bij elke nieuwe versie.
+  "keep_vars": true,
   "vars": {
     // Openbare sleutel van de Discord-app "Rotterdam VII" (geen geheim).
     "PUBLIC_KEY": "9e8787391f15b24b9d30a7e66bddaa78a70114dd8742ec6f997a4d58fc45b153"
