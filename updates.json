@@ -2,6 +2,57 @@
  "_uitleg": "Pas dit bestand aan om de updates op de website te veranderen. Zet een nieuwe update bovenaan in 'eerder'. Optioneel: 'volgende' (versie, titel, punten) voor een 'Binnenkort'-kaart. 'afbeelding' = plaatje uit de map media.",
  "eerder": [
   {
+   "versie": "1.8.0",
+   "datum": "2026-12-03",
+   "titel": {
+    "nl": "Politie, scooters en justitie",
+    "en": "Police, scooters and justice",
+    "de": "Polizei, Roller und Justiz"
+   },
+   "punten": [
+    {
+     "nl": "12 scooters om te kopen bij Beun van Vliet. Tune cilinder, uitlaat, carburateur, variateur, rollen en meer, en meet het resultaat op de rollerbank.",
+     "en": "12 scooters to buy at Beun van Vliet. Tune the cylinder, exhaust, carburettor, variator, rollers and more, and test the result on the dyno.",
+     "de": "12 Roller zum Kaufen bei Beun van Vliet. Tune Zylinder, Auspuff, Vergaser, Variomatik, Rollen und mehr und miss das Ergebnis auf dem Prüfstand."
+    },
+    {
+     "nl": "Opgevoerd? Pas op voor politiecontroles. Agenten stoppen je en rijden voor je uit naar de rollerbank. Je krijgt boetes, je scooter kan in beslag gaan en je kunt je A1-rijbewijs halen.",
+     "en": "Tuned it? Watch out for police checks. Officers pull you over and lead you to the dyno. You can get fines, your scooter can be impounded, and you can get your A1 licence.",
+     "de": "Frisiert? Vorsicht vor Polizeikontrollen. Polizisten halten dich an und fahren dir zum Prüfstand voraus. Es gibt Strafen, dein Roller kann beschlagnahmt werden, und du kannst den A1-Führerschein machen."
+    },
+    {
+     "nl": "Nieuwe app Politiedossier: boetes, in beslag genomen voertuigen en je geschiedenis.",
+     "en": "New Police record app: fines, impounded vehicles and your history.",
+     "de": "Neue App Polizeiakte: Strafen, beschlagnahmte Fahrzeuge und dein Verlauf."
+    },
+    {
+     "nl": "Aanhoudingen: handboeien, het politiebusje en een echt politiebureau met balie, kantoren en cellen. Het bureau heeft een terrein met garages en slagboom.",
+     "en": "Arrests: handcuffs, the police van and a real police station with a front desk, offices and cells. The station has its own lot with garages and a barrier.",
+     "de": "Festnahmen: Handschellen, Polizeibus und eine echte Polizeiwache mit Schalter, Büros und Zellen. Die Wache hat ein Gelände mit Garagen und Schranke."
+    },
+    {
+     "nl": "Gevangenis PI De Maasvlakte met een dagrooster, werk, kantine en medegevangenen. Zit je straf uit of ontsnap via een van drie routes.",
+     "en": "PI De Maasvlakte prison with a daily schedule, work, a canteen and fellow inmates. Serve your time or escape by one of three routes.",
+     "de": "Gefängnis PI De Maasvlakte mit Tagesplan, Arbeit, Kantine und Mithäftlingen. Sitz deine Strafe ab oder flieh über einen von drei Wegen."
+    },
+    {
+     "nl": "Werk als bijbaan bij de politie: controleer scooters, houd verdachten aan en ga op meldingen af. Je kunt promotie maken tot Brigadier.",
+     "en": "Side job with the police: check scooters, arrest suspects and respond to calls. You can be promoted up to Sergeant.",
+     "de": "Nebenjob bei der Polizei: Roller kontrollieren, Verdächtige festnehmen und Einsätze fahren. Steig bis zum Polizeimeister auf."
+    },
+    {
+     "nl": "Scooters stelen door het stuurslot te forceren. Bij heler Garage Sjonnie kun je ze verkopen, strippen of omkatten.",
+     "en": "Steal scooters by forcing the steering lock. Sell, strip or re-plate them at fence Garage Sjonnie.",
+     "de": "Roller klauen, indem du das Lenkschloss knackst. Verkaufe, schlachte aus oder frisiere sie um beim Hehler Garage Sjonnie."
+    },
+    {
+     "nl": "Alle nieuwe teksten zijn nu ook in het Engels en Duits.",
+     "en": "All new texts are now also in English and German.",
+     "de": "Alle neuen Texte jetzt auch auf Englisch und Deutsch."
+    }
+   ]
+  },
+  {
    "versie": "1.6.1",
    "datum": "2026-12-02",
    "titel": {
