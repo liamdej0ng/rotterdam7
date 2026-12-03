@@ -1,15 +1,15 @@
 {
- "version": "1.8.0",
+ "version": "1.8.2",
  "game": "https://liamdej0ng.github.io/rotterdam7/game.html",
- "sha256": "0f7f61656007fc40e41d6b41e2daaf78d2149cd1e63dbe828c63bbf805390a76",
- "notes": "Politie, scooters en justitie: tune je scooter bij Beun van Vliet, politiecontroles met rollerbank, aanhoudingen, het politiebureau, de gevangenis met drie ontsnappingsroutes, werken bij de politie, scooters stelen en heler Garage Sjonnie. Nu ook in het Engels en Duits.",
+ "sha256": "558ed6e9e3f3650deb6d111772fff658e678f9453f5bc2e45980125d44ef515c",
+ "notes": "Grotere gebouwen met verdiepingen die je in kunt, liften in alle torens en flats, woningen kopen en inrichten, een penthouse, ambulance en brandweer als bijbaan, een eigen helikopter, je eigen bedrijf, buslijnen en spits, en seizoenen.",
  "launcher": "1.0.3",
  "launcherUrl": "https://liamdej0ng.github.io/rotterdam7/",
  "app": "1.0.6",
  "appUrl": "https://github.com/liamdej0ng/rotterdam7/releases/download/v1.0.6/Rotterdam-VII-Setup-1.0.6.exe",
  "i18n": "https://liamdej0ng.github.io/rotterdam7/dict.json",
- "i18nVersion": "1.4.0",
- "i18nSha256": "012ec5f40bb2a0c15084d5fd46507e030daa83fa5332e072d335308a19159cc5",
+ "i18nVersion": "1.5.0",
+ "i18nSha256": "df41105bf83949a2361d8c3231ea58f5804143db4b300ecc255b1429f026a0be",
  "discordAppId": "1575432127783243929",
  "shop": "https://rotterdam7.liamdejong47.workers.dev"
 }

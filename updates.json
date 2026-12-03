@@ -2,6 +2,57 @@
  "_uitleg": "Pas dit bestand aan om de updates op de website te veranderen. Zet een nieuwe update bovenaan in 'eerder'. Optioneel: 'volgende' (versie, titel, punten) voor een 'Binnenkort'-kaart. 'afbeelding' = plaatje uit de map media.",
  "eerder": [
   {
+   "versie": "1.8.2",
+   "datum": "2026-12-03",
+   "titel": {
+    "nl": "Hoger, verder en de hele stad in",
+    "en": "Higher, further and into the whole city",
+    "de": "Höher, weiter und in die ganze Stadt"
+   },
+   "punten": [
+    {
+     "nl": "Politiebureaus, ziekenhuizen, de makelaar en appartementen zijn veel groter, met zijvleugels waar plek is.",
+     "en": "Police stations, hospitals, the estate agent and apartment buildings are much bigger, with side wings where there is room.",
+     "de": "Polizeiwachen, Krankenhäuser, der Makler und Apartmenthäuser sind viel größer, mit Seitenflügeln, wo Platz ist."
+    },
+    {
+     "nl": "Alle verdiepingen zijn toegankelijk met de lift: meldkamer, operatiekamers, kantoren, kantines en meer. Het dak kun je op.",
+     "en": "Every floor is reachable by lift: dispatch, operating theatres, offices, canteens and more. You can go up on the roof.",
+     "de": "Alle Stockwerke sind mit dem Aufzug erreichbar: Leitstelle, OP-Säle, Büros, Kantinen und mehr. Aufs Dach kannst du auch."
+    },
+    {
+     "nl": "Liften in alle torens en flats. Bel aan bij de buren, koop een woning of een penthouse en richt hem in met 14 soorten meubels.",
+     "en": "Lifts in every tower and flat. Ring the neighbours' bell, buy an apartment or a penthouse and furnish it with 14 kinds of furniture.",
+     "de": "Aufzüge in allen Türmen und Wohnblocks. Klingel bei den Nachbarn, kauf eine Wohnung oder ein Penthouse und richte sie mit 14 Möbelarten ein."
+    },
+    {
+     "nl": "Bijbaan bij de ambulance (eerste hulp en patiënten naar het ziekenhuis) of de brandweer (nieuwe kazerne, branden blussen). Beide met rangen.",
+     "en": "Side job with the ambulance service (first aid, patients to hospital) or the fire brigade (new fire station, put out fires). Both with ranks.",
+     "de": "Nebenjob beim Rettungsdienst (Erste Hilfe, Patienten ins Krankenhaus) oder bei der Feuerwehr (neue Feuerwache, Brände löschen). Beide mit Rängen."
+    },
+    {
+     "nl": "Helikopter huren of kopen op het dak van het ziekenhuis. Vlieg over de stad en land op daken.",
+     "en": "Rent or buy a helicopter on the hospital roof. Fly over the city and land on rooftops.",
+     "de": "Hubschrauber auf dem Krankenhausdach mieten oder kaufen. Flieg über die Stadt und lande auf Dächern."
+    },
+    {
+     "nl": "Begin je eigen bedrijf in de kantoortoren: personeel, reclame, klussen en elke dag winst.",
+     "en": "Start your own business in the office tower: staff, advertising, jobs and daily profit.",
+     "de": "Gründe deine eigene Firma im Büroturm: Personal, Werbung, Aufträge und täglicher Gewinn."
+    },
+    {
+     "nl": "Buslijnen 32 en 38 met haltes waar je kunt instappen, en spits op werkdagen.",
+     "en": "Bus lines 32 and 38 with stops where you can get on, and rush hour on weekdays.",
+     "de": "Buslinien 32 und 38 mit Haltestellen zum Einsteigen und Stoßzeit an Werktagen."
+    },
+    {
+     "nl": "Seizoenen: na de winter komen lente, zomer en herfst, met ander weer, storm en verkleurende bomen.",
+     "en": "Seasons: after winter come spring, summer and autumn, with different weather, storms and changing trees.",
+     "de": "Jahreszeiten: Nach dem Winter kommen Frühling, Sommer und Herbst, mit anderem Wetter, Sturm und sich färbenden Bäumen."
+    }
+   ]
+  },
+  {
    "versie": "1.8.0",
    "datum": "2026-12-03",
    "titel": {
