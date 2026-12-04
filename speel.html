@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<title>Rotterdam VII</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#0b0716">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="icons/app-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Rotterdam VII">
+<style>
+@font-face{font-family:Anton;src:url(fonts/anton-400.woff2) format('woff2');font-display:swap}
+@font-face{font-family:Inter;src:url(fonts/inter-600.woff2) format('woff2');font-weight:600;font-display:swap}
+@font-face{font-family:Inter;src:url(fonts/inter-800.woff2) format('woff2');font-weight:800;font-display:swap}
+html,body{margin:0;min-height:100%;background:#0b0716;color:#f4eefc;font:600 16px Inter,system-ui,sans-serif;-webkit-user-select:none;user-select:none}
+body{display:flex;align-items:center;justify-content:center;min-height:100vh;padding:env(safe-area-inset-top) 16px env(safe-area-inset-bottom);box-sizing:border-box;background:radial-gradient(ellipse at 50% 0%,#3b1a6e 0%,#120b2a 55%,#0b0716 100%)}
+.box{width:min(440px,100%);text-align:center}
+img.logo{width:110px;height:110px;border-radius:24px;box-shadow:0 10px 40px rgba(255,79,139,.35)}
+h1{font:400 44px Anton,Impact,sans-serif;text-transform:uppercase;margin:14px 0 4px;letter-spacing:.01em}
+p{color:#c9bfe0;margin:6px 0 18px;line-height:1.45}
+label{display:block;text-align:left;font-size:13px;color:#c9bfe0;margin:14px 0 6px}
+input,select{width:100%;box-sizing:border-box;padding:14px;border-radius:12px;border:2px solid #3b1a6e;background:#120b2a;color:#fff;font:600 17px Inter,system-ui;-webkit-user-select:text;user-select:text}
+.langs{display:flex;gap:8px}.langs button{flex:1;padding:12px;border-radius:12px;border:2px solid #3b1a6e;background:#120b2a;color:#fff;font:800 15px Inter,system-ui}
+.langs button.on{border-color:#ffd23a;color:#ffd23a}
+.go{margin-top:22px;width:100%;padding:18px;border:0;border-radius:14px;background:#ffd23a;color:#0b0716;font:800 19px Inter,system-ui;cursor:pointer}
+.go:disabled{opacity:.6}
+.inst{margin-top:18px;padding:14px;border-radius:12px;background:rgba(255,255,255,.06);font-size:14px;color:#c9bfe0;line-height:1.5;display:none}
+.inst b{color:#fff}.inst button{margin-top:8px;padding:12px 18px;border:0;border-radius:10px;background:#ff4f8b;color:#fff;font:800 15px Inter,system-ui}
+.err{color:#ff8fa8;min-height:20px;margin-top:10px;font-size:14px}
+.tip{font-size:13px;color:#8f84a8;margin-top:16px}
+a{color:#ffd23a}
+@media (max-height:520px){body{align-items:flex-start;padding-top:12px}img.logo{width:64px;height:64px;border-radius:14px}h1{font-size:30px;margin:6px 0 0}p{margin:2px 0 6px}label{margin:8px 0 4px}input{padding:10px}.go{margin-top:12px;padding:13px}.langs button{padding:9px}}
+</style>
+</head>
+<body>
+<div class="box">
+  <img class="logo" src="icons/app-180.png" alt="">
+  <h1>Rotterdam VII</h1>
+  <p data-t="sub"></p>
+  <label data-t="name"></label>
+  <input id="nm" maxlength="24" autocomplete="nickname">
+  <label data-t="lang"></label>
+  <div class="langs"><button data-l="nl">Nederlands</button><button data-l="en">English</button><button data-l="de">Deutsch</button></div>
+  <button class="go" id="go" data-t="play"></button>
+  <div class="err" id="err"></div>
+  <div class="inst" id="ia"><span data-t="instA"></span><br><button id="ib" data-t="instBtn"></button></div>
+  <div class="inst" id="ii" data-t="instI"></div>
+  <div class="tip" data-t="tip"></div>
+  <div class="tip"><a href="./" data-t="back"></a></div>
+</div>
+<script>
+(function(){
+var T={
+ nl:{sub:'Speel op je telefoon, tablet of in de browser.',name:'Je naam (voor je opslag)',lang:'Taal',play:'▶ SPELEN',load:'Laden…',
+   instA:'Zet Rotterdam VII als app op je beginscherm.',instBtn:'📲 App installeren',
+   instI:'<b>Als app op je iPhone of iPad:</b> tik onderin op <b>Deel</b> ⬆ en kies <b>Zet op beginscherm</b>.',
+   tip:'Houd je telefoon dwars. Links lopen, rechts slepen om rond te kijken. Je voortgang blijft op dit apparaat bewaard.',back:'← Terug naar de website',
+   noName:'Vul eerst een naam in.',fail:'Laden lukt niet. Heb je internet?'},
+ en:{sub:'Play on your phone, tablet or in the browser.',name:'Your name (for your save)',lang:'Language',play:'▶ PLAY',load:'Loading…',
+   instA:'Add Rotterdam VII to your home screen as an app.',instBtn:'📲 Install app',
+   instI:'<b>As an app on your iPhone or iPad:</b> tap <b>Share</b> ⬆ at the bottom and choose <b>Add to Home Screen</b>.',
+   tip:'Hold your phone sideways. Left side to walk, drag on the right to look around. Your progress is saved on this device.',back:'← Back to the website',
+   noName:'Enter a name first.',fail:'Loading failed. Are you online?'},
+ de:{sub:'Spiel auf deinem Handy, Tablet oder im Browser.',name:'Dein Name (für deinen Spielstand)',lang:'Sprache',play:'▶ SPIELEN',load:'Lädt…',
+   instA:'Leg Rotterdam VII als App auf deinen Startbildschirm.',instBtn:'📲 App installieren',
+   instI:'<b>Als App auf deinem iPhone oder iPad:</b> tippe unten auf <b>Teilen</b> ⬆ und wähle <b>Zum Home-Bildschirm</b>.',
+   tip:'Halte dein Handy quer. Links laufen, rechts wischen zum Umsehen. Dein Fortschritt bleibt auf diesem Gerät gespeichert.',back:'← Zurück zur Website',
+   noName:'Gib zuerst einen Namen ein.',fail:'Laden fehlgeschlagen. Bist du online?'}};
+var L;try{L=localStorage.getItem('r7lang');}catch(e){}
+if(!T[L]){var n=(navigator.language||'').slice(0,2).toLowerCase();L=T[n]?n:'en';}
+var $=function(i){return document.getElementById(i)};
+function lang(l){L=l;try{localStorage.setItem('r7lang',l);}catch(e){}document.documentElement.lang=l;
+  document.querySelectorAll('[data-t]').forEach(function(e){e.innerHTML=T[l][e.getAttribute('data-t')];});
+  document.querySelectorAll('.langs button').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-l')===l);});}
+document.querySelectorAll('.langs button').forEach(function(b){b.onclick=function(){lang(b.getAttribute('data-l'));};});
+lang(L);
+try{$('nm').value=localStorage.getItem('r7webuser')||'';}catch(e){}
+var standalone=matchMedia('(display-mode: standalone)').matches||matchMedia('(display-mode: fullscreen)').matches||navigator.standalone;
+var ios=/iPad|iPhone|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+if(!standalone&&ios)$('ii').style.display='block';
+var dp=null;addEventListener('beforeinstallprompt',function(e){e.preventDefault();dp=e;if(!standalone)$('ia').style.display='block';});
+$('ib').onclick=function(){if(dp){dp.prompt();dp=null;$('ia').style.display='none';}};
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(function(){});
+$('go').onclick=function(){
+  var u=($('nm').value||'').replace(/[^\w\- ]/g,'').trim().slice(0,24);
+  if(!u){$('err').textContent=T[L].noName;return;}
+  try{localStorage.setItem('r7webuser',u);}catch(e){}
+  $('go').disabled=true;$('go').textContent=T[L].load;$('err').textContent='';
+  fetch('update.json',{cache:'no-store'}).then(function(r){return r.json();}).catch(function(){return {};}).then(function(up){
+    var v=encodeURIComponent((up&&up.version)||'0'),iv=encodeURIComponent((up&&up.i18nVersion)||'0');
+    return Promise.all([fetch('game.html?v='+v).then(function(r){if(!r.ok)throw 0;return r.text();}),
+      fetch('dict.json?v='+iv).then(function(r){return r.ok?r.json():{};}).catch(function(){return {};}),
+      fetch('lib/i18n.js').then(function(r){return r.text();})]);
+  }).then(function(a){
+    var html=a[0],tag='<script>/*__R7I18N__*/'+a[2]+';R7I18N('+JSON.stringify(a[1]).replace(/<\/(script)/gi,'<\\/$1')+')<\/script>';
+    html=/<head[^>]*>/i.test(html)?html.replace(/<head[^>]*>/i,function(m){return m+tag;}):tag+html;
+    var q=new URLSearchParams({web:'1',user:u,lang:L,fs:'1'});if(new URLSearchParams(location.search).get('touch')==='1')q.set('touch','1');
+    history.replaceState(null,'','speel.html?'+q.toString());
+    document.open();document.write(html);document.close();
+  }).catch(function(){$('go').disabled=false;$('go').textContent=T[L].play;$('err').textContent=T[L].fail;});
+};
+$('nm').onkeydown=function(e){if(e.key==='Enter')$('go').click();};
+})();
+</script>
+</body>
+</html>

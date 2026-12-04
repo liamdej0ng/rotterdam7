@@ -2,6 +2,32 @@
  "_uitleg": "Pas dit bestand aan om de updates op de website te veranderen. Zet een nieuwe update bovenaan in 'eerder'. Optioneel: 'volgende' (versie, titel, punten) voor een 'Binnenkort'-kaart. 'afbeelding' = plaatje uit de map media.",
  "eerder": [
   {
+   "versie": "1.8.5",
+   "datum": "2026-12-04",
+   "titel": {
+    "nl": "Nu ook op je telefoon",
+    "en": "Now on your phone too",
+    "de": "Jetzt auch auf dem Handy"
+   },
+   "punten": [
+    {
+     "nl": "Speel Rotterdam VII op iPhone, Android en tablets. Op de website staat de knop iPhone & Android.",
+     "en": "Play Rotterdam VII on iPhone, Android and tablets. Find the iPhone & Android button on the website.",
+     "de": "Spiel Rotterdam VII auf iPhone, Android und Tablets. Auf der Website findest du den Knopf iPhone & Android."
+    },
+    {
+     "nl": "Aanraakbediening: links lopen of rijden, rechts slepen om rond te kijken, en knoppen voor schieten, springen, instappen, de kaart en je telefoon.",
+     "en": "Touch controls: walk or drive on the left, drag on the right to look around, plus buttons for shooting, jumping, getting in, the map and your phone.",
+     "de": "Touch-Steuerung: links laufen oder fahren, rechts wischen zum Umsehen, dazu Knöpfe zum Schießen, Springen, Einsteigen, für die Karte und dein Handy."
+    },
+    {
+     "nl": "Zet het spel als app op je beginscherm. Je voortgang blijft op je apparaat bewaard.",
+     "en": "Add the game to your home screen as an app. Your progress stays saved on your device.",
+     "de": "Leg das Spiel als App auf deinen Startbildschirm. Dein Fortschritt bleibt auf deinem Gerät gespeichert."
+    }
+   ]
+  },
+  {
    "versie": "1.8.4",
    "datum": "2026-12-04",
    "titel": {

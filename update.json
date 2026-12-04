@@ -1,15 +1,15 @@
 {
- "version": "1.8.4",
+ "version": "1.8.5",
  "game": "https://liamdej0ng.github.io/rotterdam7/game.html",
- "sha256": "980db891a6b48531051f784e1ade5ef1698b60cb6bed82616814a4f5ff145478",
- "notes": "Meer fps voor iedereen, mooiere graphics (Ultra-stand, regenplassen, neon bij nacht, gras en bloemen) en heel veel nieuws: huisdieren, minigames, vissen, strand, verhaal hoofdstuk 2, ophaalbrug, schaatsen, sneeuwballen, Car Meet, rijschool, sportschool, kapper, kerstmarkt en meer.",
+ "sha256": "ec2f6ef3da5d5f7e5accb641d6efc463101bc4aed5b853a79b36c4a55e4998fc",
+ "notes": "Rotterdam VII is nu ook te spelen op iPhone, Android en tablets, met aanraakbediening. Zet hem als app op je beginscherm via rotterdamvii.nl.",
  "launcher": "1.0.3",
  "launcherUrl": "https://liamdej0ng.github.io/rotterdam7/",
  "app": "1.0.6",
  "appUrl": "https://github.com/liamdej0ng/rotterdam7/releases/download/v1.0.6/Rotterdam-VII-Setup-1.0.6.exe",
  "i18n": "https://liamdej0ng.github.io/rotterdam7/dict.json",
- "i18nVersion": "1.6.0",
- "i18nSha256": "25cb9eb9e6c2434ccd546c6110a2946260fd117a58ac4ce84a27bde1f07f2e27",
+ "i18nVersion": "1.6.1",
+ "i18nSha256": "f15f4d7dda559164170af2ca75ea99de16873554e0057b88082c748004483733",
  "discordAppId": "1575432127783243929",
  "shop": "https://rotterdam7.liamdejong47.workers.dev"
 }
