@@ -1,15 +1,15 @@
 {
- "version": "1.8.2",
+ "version": "1.8.4",
  "game": "https://liamdej0ng.github.io/rotterdam7/game.html",
- "sha256": "558ed6e9e3f3650deb6d111772fff658e678f9453f5bc2e45980125d44ef515c",
- "notes": "Grotere gebouwen met verdiepingen die je in kunt, liften in alle torens en flats, woningen kopen en inrichten, een penthouse, ambulance en brandweer als bijbaan, een eigen helikopter, je eigen bedrijf, buslijnen en spits, en seizoenen.",
+ "sha256": "980db891a6b48531051f784e1ade5ef1698b60cb6bed82616814a4f5ff145478",
+ "notes": "Meer fps voor iedereen, mooiere graphics (Ultra-stand, regenplassen, neon bij nacht, gras en bloemen) en heel veel nieuws: huisdieren, minigames, vissen, strand, verhaal hoofdstuk 2, ophaalbrug, schaatsen, sneeuwballen, Car Meet, rijschool, sportschool, kapper, kerstmarkt en meer.",
  "launcher": "1.0.3",
  "launcherUrl": "https://liamdej0ng.github.io/rotterdam7/",
  "app": "1.0.6",
  "appUrl": "https://github.com/liamdej0ng/rotterdam7/releases/download/v1.0.6/Rotterdam-VII-Setup-1.0.6.exe",
  "i18n": "https://liamdej0ng.github.io/rotterdam7/dict.json",
- "i18nVersion": "1.5.0",
- "i18nSha256": "df41105bf83949a2361d8c3231ea58f5804143db4b300ecc255b1429f026a0be",
+ "i18nVersion": "1.6.0",
+ "i18nSha256": "25cb9eb9e6c2434ccd546c6110a2946260fd117a58ac4ce84a27bde1f07f2e27",
  "discordAppId": "1575432127783243929",
  "shop": "https://rotterdam7.liamdejong47.workers.dev"
 }

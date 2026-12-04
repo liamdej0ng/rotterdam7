@@ -2,6 +2,67 @@
  "_uitleg": "Pas dit bestand aan om de updates op de website te veranderen. Zet een nieuwe update bovenaan in 'eerder'. Optioneel: 'volgende' (versie, titel, punten) voor een 'Binnenkort'-kaart. 'afbeelding' = plaatje uit de map media.",
  "eerder": [
   {
+   "versie": "1.8.4",
+   "datum": "2026-12-04",
+   "titel": {
+    "nl": "Winterpret, meer fps en een stad vol leven",
+    "en": "Winter fun, more fps and a city full of life",
+    "de": "Winterspaß, mehr FPS und eine Stadt voller Leben"
+   },
+   "punten": [
+    {
+     "nl": "Meer fps: kleine dingen ver weg en lampjes overdag kosten geen rekenkracht meer, verkeer en mensen ver weg rekenen minder. Loopt het toch niet soepel, dan gaan de graphics vanzelf een stapje omlaag.",
+     "en": "More fps: small things far away and lamps during the day no longer cost performance, and distant traffic and people need less work. If it still isn’t smooth, the graphics drop a step automatically.",
+     "de": "Mehr FPS: kleine Dinge in der Ferne und Lampen am Tag kosten keine Leistung mehr, Verkehr und Leute in der Ferne brauchen weniger Rechenzeit. Läuft es trotzdem nicht flüssig, geht die Grafik automatisch eine Stufe runter."
+    },
+    {
+     "nl": "Nieuwe graphics-stand Ultra, kleurfilters en extra scherp beeld. Spiegelende plassen bij regen, lichtvlekken van koplampen, neon bij nacht, gras en bloemen, rook, stof en schuim achter boten.",
+     "en": "New Ultra graphics setting, colour filters and extra sharp picture. Reflective puddles in the rain, headlight pools, neon at night, grass and flowers, smoke, dust and foam behind boats.",
+     "de": "Neue Grafikstufe Ultra, Farbfilter und extra scharfes Bild. Spiegelnde Pfützen bei Regen, Scheinwerferlicht auf der Straße, Neon bei Nacht, Gras und Blumen, Rauch, Staub und Schaum hinter Booten."
+    },
+    {
+     "nl": "Huisdieren, darts, bowlen, karten, pannavoetbal, vissen, een strand met volleybal en een drukke haven met containerschip.",
+     "en": "Pets, darts, bowling, karting, street football, fishing, a beach with volleyball and a busy harbour with a container ship.",
+     "de": "Haustiere, Darts, Bowling, Kart, Straßenfußball, Angeln, ein Strand mit Volleyball und ein belebter Hafen mit Containerschiff."
+    },
+    {
+     "nl": "Verhaal hoofdstuk 2: De Havenbaron. Plus 42 prestaties, vrienden bellen om uit te gaan, bioscoop en concerten.",
+     "en": "Story chapter 2: The Harbour Baron. Plus 42 achievements, calling friends to go out, cinema and concerts.",
+     "de": "Story-Kapitel 2: Der Hafenbaron. Dazu 42 Erfolge, Freunde anrufen zum Ausgehen, Kino und Konzerte."
+    },
+    {
+     "nl": "Auto’s tunen met neon, getinte ramen en meer motor. Garageboxen voor je verzameling en elke vrijdagavond een Car Meet.",
+     "en": "Tune cars with neon, tinted windows and more engine. Lock-up garages for your collection and a Car Meet every Friday night.",
+     "de": "Autos tunen mit Neon, getönten Scheiben und mehr Motor. Garagenboxen für deine Sammlung und jeden Freitagabend ein Car Meet."
+    },
+    {
+     "nl": "Een ophaalbrug die opengaat voor schepen, OV-fietsen, fietspaden en een taxi-app.",
+     "en": "A bascule bridge that opens for ships, rental bikes, cycle paths and a taxi app.",
+     "de": "Eine Klappbrücke, die sich für Schiffe öffnet, Leihräder, Radwege und eine Taxi-App."
+    },
+    {
+     "nl": "Nieuwe bijbanen: pakketbezorger, fietskoerier, ober en handelen op de markt.",
+     "en": "New side jobs: parcel courier, bike courier, waiter and trading at the market.",
+     "de": "Neue Nebenjobs: Paketbote, Fahrradkurier, Kellner und Handel auf dem Markt."
+    },
+    {
+     "nl": "Rijschool met examens voor auto, motor en vrachtwagen. Sportschool voor meer conditie en kracht. Kapper en tattooshop.",
+     "en": "Driving school with tests for car, motorcycle and lorry. Gym for more stamina and strength. Barber and tattoo shop.",
+     "de": "Fahrschule mit Prüfungen für Auto, Motorrad und Lkw. Fitnessstudio für mehr Ausdauer und Kraft. Friseur und Tattoostudio."
+    },
+    {
+     "nl": "Winter: schaatsen en ijshockey op de vijver, sneeuwballengevechten, de kerstmarkt en Sinterklaas met 30 zakjes pepernoten om te zoeken. Oud & Nieuw met vuurwerk.",
+     "en": "Winter: skating and ice hockey on the pond, snowball fights, the Christmas market and Sinterklaas with 30 bags of pepernoten to find. New Year’s Eve with fireworks.",
+     "de": "Winter: Eislaufen und Eishockey auf dem Teich, Schneeballschlachten, der Weihnachtsmarkt und Sinterklaas mit 30 Tüten Pfeffernüssen zum Suchen. Silvester mit Feuerwerk."
+    },
+    {
+     "nl": "Twee nieuwe radiozenders met nieuws over wat jij doet, en tv thuis met journaal en weerbericht.",
+     "en": "Two new radio stations with news about what you do, and TV at home with the news and weather forecast.",
+     "de": "Zwei neue Radiosender mit Nachrichten über das, was du tust, und Fernsehen zu Hause mit Nachrichten und Wetterbericht."
+    }
+   ]
+  },
+  {
    "versie": "1.8.2",
    "datum": "2026-12-03",
    "titel": {
