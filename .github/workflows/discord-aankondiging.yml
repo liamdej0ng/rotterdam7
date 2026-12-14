@@ -2,6 +2,13 @@ name: Aankondiging RDAM7 (bot)
 # Handmatig starten: de bot heet voortaan RDAM7 en zet de Roblox-aankondiging in het updates-kanaal, met de Update Ping-rol.
 on:
   workflow_dispatch:
+    inputs:
+      kanaal:
+        description: 'Deel van de kanaalnaam waar het bericht in moet'
+        default: 'aankondigingen'
+      weghalen:
+        description: 'Kanaal-ID/bericht-ID van een eerder bericht van de bot om weg te halen (leeg = niks)'
+        default: ''
 
 jobs:
   post:
@@ -11,6 +18,8 @@ jobs:
         env:
           TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
           WEBHOOK: ${{ secrets.DISCORD_WEBHOOK_UPDATES }}
+          KANAAL: ${{ inputs.kanaal }}
+          WEGHALEN: ${{ inputs.weghalen }}
         run: |
           if [ -z "$TOKEN" ]; then echo "Geen DISCORD_BOT_TOKEN-secret ingesteld."; exit 1; fi
           if [ -z "$WEBHOOK" ]; then echo "Geen DISCORD_WEBHOOK_UPDATES-secret ingesteld (nodig om het kanaal te vinden)."; exit 1; fi
@@ -33,8 +42,18 @@ jobs:
               print('Botnaam is nu:', me.get('username'))
           except Exception:
               print('Hernoemen lukte niet (Discord staat dit maar een paar keer per uur toe). Bericht gaat wel door.')
-          # 2) het updates-kanaal opzoeken via de bestaande webhook
-          kanaal = call('GET', os.environ['WEBHOOK'].strip(), auth=False)['channel_id']
+          # 2) het juiste kanaal opzoeken op naam in de server van de webhook
+          guild = call('GET', os.environ['WEBHOOK'].strip(), auth=False)['guild_id']
+          zoek = (os.environ.get('KANAAL') or 'aankondigingen').lower()
+          kanalen = [c for c in call('GET', f'{API}/guilds/{guild}/channels') if c.get('type') in (0, 5) and zoek in c.get('name', '').lower()]
+          if not kanalen: raise SystemExit('Geen kanaal gevonden met ' + zoek)
+          kanaal = kanalen[0]['id']; print('Kanaal:', kanalen[0]['name'])
+          # eventueel een oud bericht van de bot weghalen
+          w = (os.environ.get('WEGHALEN') or '').strip()
+          if '/' in w:
+              ck, mk = w.split('/', 1)
+              try: call('DELETE', f'{API}/channels/{ck}/messages/{mk}'); print('Oud bericht weggehaald.')
+              except Exception: print('Oud bericht weghalen lukte niet.')
           rol = '1575498808777908294'
           tekst = (
             "# 🚨 GROOT NIEUWS 🚨\n\n"
