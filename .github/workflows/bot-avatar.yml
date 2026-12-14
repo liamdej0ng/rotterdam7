@@ -1,0 +1,29 @@
+name: Bot-profielfoto instellen
+# Handmatig starten: zet media/rdam7-avatar.png als profielfoto van de RDAM7-bot.
+on:
+  workflow_dispatch:
+
+jobs:
+  avatar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Profielfoto uploaden
+        env:
+          TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
+        run: |
+          if [ -z "$TOKEN" ]; then echo "Geen DISCORD_BOT_TOKEN-secret ingesteld."; exit 1; fi
+          python3 - <<'PY'
+          import base64, json, os, urllib.request
+          T = ''.join(os.environ['TOKEN'].split())
+          if T.startswith('Bot'): T = T[3:]
+          img = 'data:image/png;base64,' + base64.b64encode(open('media/rdam7-avatar.png', 'rb').read()).decode()
+          req = urllib.request.Request('https://discord.com/api/v10/users/@me', method='PATCH',
+              data=json.dumps({'avatar': img}).encode(),
+              headers={'Authorization': 'Bot ' + T, 'Content-Type': 'application/json', 'User-Agent': 'RDAM7-bot (https://rotterdamvii.nl, 1)'})
+          try:
+              me = json.loads(urllib.request.urlopen(req).read())
+              print('Profielfoto ingesteld voor', me.get('username'))
+          except urllib.error.HTTPError as e:
+              print('HTTP', e.code, e.read()[:300]); raise
+          PY

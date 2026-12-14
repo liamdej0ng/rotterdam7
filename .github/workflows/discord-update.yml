@@ -32,7 +32,7 @@ jobs:
           beschrijving = '\n'.join('• ' + p.rstrip('.') for p in punten)[:3500]
           bericht = {
             'username': 'RDAM7 Updates',
-            'avatar_url': 'https://liamdej0ng.github.io/rotterdam7/discord-icon.png',
+            'avatar_url': 'https://rotterdamvii.nl/media/rdam7-avatar.png',
             'content': '<@&1575498808777908294> Er is een nieuwe update van RDAM7! 🎉',
             'allowed_mentions': {'roles': ['1575498808777908294']},
             'embeds': [{
