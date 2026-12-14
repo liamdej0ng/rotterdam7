@@ -1,4 +1,4 @@
-// Personages van Rotterdam VII (canon uit het Game Design Document).
+// Personages van RDAM7 (canon uit het Game Design Document).
 // Afbeeldingen: originele bestanden in media/characters/, ongewijzigd.
 // Geheimen staan bewust NIET op de website (geen spoilers).
 window.R7_CHARS = [

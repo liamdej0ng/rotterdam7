@@ -1,4 +1,4 @@
-// Rotterdam VII als app: eerst internet (nieuwste versie), zonder internet uit de opslag.
+// RDAM7 als app: eerst internet (nieuwste versie), zonder internet uit de opslag.
 const C='r7-web-1';
 const PRE=['speel.html','manifest.webmanifest','lib/three.min.js','lib/i18n.js','icons/app-180.png','icons/app-192.png','icons/app-512.png','favicon.png'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(C).then(c=>c.addAll(PRE)).then(()=>self.skipWaiting()));});

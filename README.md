@@ -1,4 +1,4 @@
-# Rotterdam VII
+# RDAM7
 
 Een Nederlandse open-wereld game in Rotterdam: rijden, missies, een verhaal, de radio, garages en nog veel meer. In het Nederlands, Engels en Duits.
 

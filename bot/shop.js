@@ -1,4 +1,4 @@
-// Rotterdam VII-winkel: speler-ID met herstelcode, betalen met iDEAL (via Paddle), aankopen bewaren.
+// RDAM7-winkel: speler-ID met herstelcode, betalen met iDEAL (via Paddle), aankopen bewaren.
 // Draait in dezelfde Cloudflare Worker als de Discord-bot.
 //
 // Betalen gaat via Paddle: Paddle is de verkoper (merchant of record), regelt iDEAL én de btw. Geen KvK nodig.
@@ -98,7 +98,7 @@ export async function shop(req, env) {
   if (req.method === 'OPTIONS') return new Response(null, { headers: CORS });
 
   if (p === '/shop/catalog') return json({ items: CATALOG, ready: !!ready(env), ontbreekt: ['PADDLE_API_KEY', 'PADDLE_WEBHOOK_SECRET', 'PADDLE_CLIENT_TOKEN'].filter(k => !env[k]) });
-  if (!ready(env)) return p.startsWith('/shop/') ? json({ error: 'De winkel is nog niet ingesteld.' }, 503) : page('Nog niet klaar', 'De winkel van Rotterdam VII is nog niet ingesteld.');
+  if (!ready(env)) return p.startsWith('/shop/') ? json({ error: 'De winkel is nog niet ingesteld.' }, 503) : page('Nog niet klaar', 'De winkel van RDAM7 is nog niet ingesteld.');
 
   // 1) Speler-ID. Geen account nodig: de herstelcode IS de sleutel (80 bits willekeur), het ID is er een hash van.
   //    De launcher maakt bij de eerste keer een code aan en bewaart die. Op een nieuwe pc vul je dezelfde code in.
@@ -136,7 +136,7 @@ export async function shop(req, env) {
         items: [{ quantity: 1, price: {
           name: it.name, description: it.name, tax_mode: 'internal',               // prijs is inclusief btw
           unit_price: { amount: cents(it.price), currency_code: 'EUR' },
-          product: { name: 'Rotterdam VII – ' + it.name, description: it.desc, tax_category: 'standard' },
+          product: { name: 'RDAM7 – ' + it.name, description: it.desc, tax_category: 'standard' },
         } }],
         currency_code: 'EUR',
         custom_data: { uid: t.u, item: b.item, name: t.n },
@@ -172,7 +172,7 @@ export async function shop(req, env) {
     }
     return new Response('ok');
   }
-  if (p === '/shop/klaar') return page('Bedankt! 🎉', 'Je betaling wordt verwerkt. Ga terug naar Rotterdam VII: je aankoop verschijnt binnen een paar seconden in de Winkel-app op je telefoon.');
+  if (p === '/shop/klaar') return page('Bedankt! 🎉', 'Je betaling wordt verwerkt. Ga terug naar RDAM7: je aankoop verschijnt binnen een paar seconden in de Winkel-app op je telefoon.');
 
   return null; // geen winkel-route
 }

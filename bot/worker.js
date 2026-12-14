@@ -1,6 +1,6 @@
-// Rotterdam VII-bot voor Discord: /stats, /versie en /tip.
+// RDAM7-bot voor Discord: /stats, /versie en /tip.
 // Draait gratis op Cloudflare Workers. Discord stuurt elk slash-commando naar deze URL.
-// Nodig: omgevingsvariabele PUBLIC_KEY (de "Public Key" van de Discord-app Rotterdam VII).
+// Nodig: omgevingsvariabele PUBLIC_KEY (de "Public Key" van de Discord-app RDAM7).
 
 import { shop } from './shop.js';
 export { ShopStore } from './shop.js';
@@ -51,7 +51,7 @@ async function stats() {
   let totaal = 0, laatst = 0;
   rel.forEach((x, i) => (x.assets || []).filter(a => a.name.endsWith('.exe')).forEach(a => { totaal += a.download_count; if (i === 0) laatst += a.download_count; }));
   return antwoord({
-    title: '📊 Rotterdam VII in cijfers',
+    title: '📊 RDAM7 in cijfers',
     fields: [
       { name: '⬇️ Downloads totaal', value: nl(totaal), inline: true },
       { name: '🆕 Nieuwste app', value: `${rel[0] ? rel[0].tag_name : '-'} (${nl(laatst)}×)`, inline: true },
@@ -84,7 +84,7 @@ export default {
       try { const r = await shop(req, env); if (r) return r; } catch (e) { return new Response('Winkelfout', { status: 500 }); }
       return new Response('Niet gevonden', { status: 404 });
     }
-    if (req.method !== 'POST') return new Response('Rotterdam VII-bot draait ✅');
+    if (req.method !== 'POST') return new Response('RDAM7-bot draait ✅');
     const body = await req.text();
     if (!(await echtVanDiscord(req, body, env.PUBLIC_KEY))) return new Response('Ongeldige handtekening', { status: 401 });
     const i = JSON.parse(body);

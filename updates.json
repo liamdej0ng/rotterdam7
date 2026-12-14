@@ -2,6 +2,32 @@
  "_uitleg": "Pas dit bestand aan om de updates op de website te veranderen. Zet een nieuwe update bovenaan in 'eerder'. Optioneel: 'volgende' (versie, titel, punten) voor een 'Binnenkort'-kaart. 'afbeelding' = plaatje uit de map media.",
  "eerder": [
   {
+   "versie": "1.8.6",
+   "datum": "2026-12-14",
+   "titel": {
+    "nl": "Nieuwe naam: RDAM7",
+    "en": "New name: RDAM7",
+    "de": "Neuer Name: RDAM7"
+   },
+   "punten": [
+    {
+     "nl": "Rotterdam VII heet vanaf nu RDAM7 en komt binnenkort naar Roblox.",
+     "en": "Rotterdam VII is now called RDAM7 and is coming to Roblox soon.",
+     "de": "Rotterdam VII heißt ab jetzt RDAM7 und kommt bald zu Roblox."
+    },
+    {
+     "nl": "Nieuwe telefoonbediening: een joystick die meebeweegt met je duim, rondkijken door te slepen, en een actieknop die alleen verschijnt als er iets te doen is.",
+     "en": "New phone controls: a joystick that follows your thumb, drag to look around, and an action button that only shows up when there is something to do.",
+     "de": "Neue Handy-Steuerung: ein Joystick, der deinem Daumen folgt, Umsehen per Wischen und ein Aktionsknopf, der nur erscheint, wenn es etwas zu tun gibt."
+    },
+    {
+     "nl": "Alle andere knoppen zitten in het ☰-menu, met instellingen voor rondkijksnelheid, knopgrootte en trillen.",
+     "en": "All other buttons are in the ☰ menu, with settings for look speed, button size and vibration.",
+     "de": "Alle anderen Knöpfe sind im ☰-Menü, mit Einstellungen für Umsehgeschwindigkeit, Knopfgröße und Vibration."
+    }
+   ]
+  },
+  {
    "versie": "1.8.5",
    "datum": "2026-12-04",
    "titel": {
@@ -11,9 +37,9 @@
    },
    "punten": [
     {
-     "nl": "Speel Rotterdam VII op iPhone, Android en tablets. Op de website staat de knop iPhone & Android.",
-     "en": "Play Rotterdam VII on iPhone, Android and tablets. Find the iPhone & Android button on the website.",
-     "de": "Spiel Rotterdam VII auf iPhone, Android und Tablets. Auf der Website findest du den Knopf iPhone & Android."
+     "nl": "Speel RDAM7 op iPhone, Android en tablets. Op de website staat de knop iPhone & Android.",
+     "en": "Play RDAM7 on iPhone, Android and tablets. Find the iPhone & Android button on the website.",
+     "de": "Spiel RDAM7 auf iPhone, Android und Tablets. Auf der Website findest du den Knopf iPhone & Android."
     },
     {
      "nl": "Aanraakbediening: links lopen of rijden, rechts slepen om rond te kijken, en knoppen voor schieten, springen, instappen, de kaart en je telefoon.",
@@ -537,9 +563,9 @@
      "de": "Höhere Missionsbelohnungen, Handbremsen-Drift auf glatten Straßen, eine neue Hupe und Fahrer steigen aus, wenn du ihr Auto klaust"
     },
     {
-     "nl": "Je ziet nu \"Speelt Rotterdam VII\" in je Discord-status",
-     "en": "You now show \"Playing Rotterdam VII\" in your Discord status",
-     "de": "In deinem Discord-Status steht jetzt „Spielt Rotterdam VII“"
+     "nl": "Je ziet nu \"Speelt RDAM7\" in je Discord-status",
+     "en": "You now show \"Playing RDAM7\" in your Discord status",
+     "de": "In deinem Discord-Status steht jetzt „Spielt RDAM7“"
     }
    ],
    "afbeelding": "media/maastoren.jpg"

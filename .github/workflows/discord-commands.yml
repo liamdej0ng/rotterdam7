@@ -1,5 +1,5 @@
 name: Bot-commando's registreren
-# Registreert /stats, /versie en /tip bij de Discord-app "Rotterdam VII".
+# Registreert /stats, /versie en /tip bij de Discord-app "RDAM7".
 # Eenmalig handmatig starten (Actions > Bot-commando's registreren > Run workflow).
 on:
   workflow_dispatch:

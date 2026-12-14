@@ -1,0 +1,54 @@
+name: Aankondiging RDAM7 (bot)
+# Handmatig starten: de bot heet voortaan RDAM7 en zet de Roblox-aankondiging in het updates-kanaal, met de Update Ping-rol.
+on:
+  workflow_dispatch:
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Bot hernoemen en bericht sturen
+        env:
+          TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
+          WEBHOOK: ${{ secrets.DISCORD_WEBHOOK_UPDATES }}
+        run: |
+          if [ -z "$TOKEN" ]; then echo "Geen DISCORD_BOT_TOKEN-secret ingesteld."; exit 1; fi
+          if [ -z "$WEBHOOK" ]; then echo "Geen DISCORD_WEBHOOK_UPDATES-secret ingesteld (nodig om het kanaal te vinden)."; exit 1; fi
+          python3 - <<'PY'
+          import json, os, urllib.request, urllib.error
+          T = ''.join(os.environ['TOKEN'].split())
+          if T.startswith('Bot'): T = T[3:]
+          API = 'https://discord.com/api/v10'
+          def call(method, url, data=None, auth=True):
+              h = {'Content-Type': 'application/json', 'User-Agent': 'RDAM7-bot (https://rotterdamvii.nl, 1)'}
+              if auth: h['Authorization'] = 'Bot ' + T
+              req = urllib.request.Request(url, method=method, headers=h, data=json.dumps(data).encode() if data is not None else None)
+              try:
+                  with urllib.request.urlopen(req) as r: return json.loads(r.read() or b'{}')
+              except urllib.error.HTTPError as e:
+                  print(method, url.split('?')[0].replace(T, '***'), 'HTTP', e.code, e.read()[:300]); raise
+          # 1) bot heet voortaan RDAM7
+          try:
+              me = call('PATCH', API + '/users/@me', {'username': 'RDAM7'})
+              print('Botnaam is nu:', me.get('username'))
+          except Exception:
+              print('Hernoemen lukte niet (Discord staat dit maar een paar keer per uur toe). Bericht gaat wel door.')
+          # 2) het updates-kanaal opzoeken via de bestaande webhook
+          kanaal = call('GET', os.environ['WEBHOOK'].strip(), auth=False)['channel_id']
+          rol = '1575498808777908294'
+          tekst = (
+            "# 🚨 GROOT NIEUWS 🚨\n\n"
+            f"<@&{rol}>\n\n"
+            "**Rotterdam VII komt binnenkort naar Roblox!** 🎮🇳🇱\n\n"
+            "En met een nieuwe stap hoort een nieuwe naam. Vanaf nu gaan we verder als:\n\n"
+            "# 🔥 RDAM7 🔥\n\n"
+            "**Wat betekent dit voor jou?**\n"
+            "> 🌍 Spelen op Roblox: op je pc, telefoon, tablet of console\n"
+            "> 👥 Samen met je vrienden de stad onveilig maken\n"
+            "> 🏙️ Hetzelfde Rotterdam-gevoel, alleen groter en beter\n\n"
+            "We zijn er hard mee bezig en de release komt **heel dichtbij**. Houd dit kanaal in de gaten, want sneak peeks komen eraan 👀\n\n"
+            "**RDAM7. Binnenkort op Roblox.** 🏁"
+          )
+          m = call('POST', f'{API}/channels/{kanaal}/messages', {'content': tekst, 'allowed_mentions': {'roles': [rol]}})
+          print('Aankondiging gepost door de bot, bericht', m.get('id'))
+          PY
