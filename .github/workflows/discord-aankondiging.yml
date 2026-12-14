@@ -49,6 +49,6 @@ jobs:
             "We zijn er hard mee bezig en de release komt **heel dichtbij**. Houd dit kanaal in de gaten, want sneak peeks komen eraan 👀\n\n"
             "**RDAM7. Binnenkort op Roblox.** 🏁"
           )
-          m = call('POST', f'{API}/channels/{kanaal}/messages', {'content': tekst, 'allowed_mentions': {'roles': [rol]}})
+          m = call('POST', f'{API}/channels/{kanaal}/messages', {'content': tekst, 'allowed_mentions': {'roles': [rol]}, 'embeds': [{'color': 0xFF4F8B, 'image': {'url': 'https://rotterdamvii.nl/media/rdam7-roblox.jpg'}}]})
           print('Aankondiging gepost door de bot, bericht', m.get('id'))
           PY
